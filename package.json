@@ -1,0 +1,27 @@
+{
+  "name": "reactpro-student-management-system",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ReactPro - Full-Stack-Ready Student Management System built with React, Vite, Context API, React Router, Axios, and JSON Server.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server --watch db.json --port 5000 --fks _id",
+    "dev:all": "concurrently -n \"API,WEB\" -c \"cyan,green\" \"npm run server\" \"vite\""
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "json-server": "^0.17.4",
+    "vite": "^6.0.3"
+  }
+}
